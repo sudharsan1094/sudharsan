@@ -1,38 +1,60 @@
 # Sudharsan S
 
-**Software Engineering Student · Java Backend Development · AI / ML Systems**
+**Software Engineering Student | Java Backend Development | Applied AI Systems**
 
-I build software with an interest in backend architecture, reliable APIs, distributed communication, and AI-assisted engineering. My projects explore practical system design through implementation, testing, and documentation.
+I build backend services and AI-assisted software systems, with an emphasis on reliable APIs, data persistence, distributed communication and testable behavior.
 
-## Selected projects
+[Explore my repositories](https://github.com/sudharsan1094?tab=repositories) · [Featured projects](#featured-projects) · [Technical toolkit](#technical-toolkit)
 
-| Project | Engineering focus | Technologies |
-| :--- | :--- | :--- |
-| [**PathGuard**](https://github.com/sudharsan1094/PathGuard) | Patch verification with reproduction tests, isolated execution and regression checks | Python, Docker, pytest, MCP |
-| [**URL Shortener**](https://github.com/sudharsan1094/url-shortener-backend-v1-) | URL shortening service with authentication, caching and persistence | Java, Spring Boot, Redis, MySQL, JWT |
-| [**Real-time Collaborative Editor**](https://github.com/sudharsan1094/realtime-editor) | WebSocket communication, Redis publish/subscribe and document persistence | Java, Spring Boot, Redis, MySQL, React |
-| [**MemoryOS**](https://github.com/sudharsan1094/MemoryOS) | AI memory extraction, retrieval and chat integration | Python, ChromaDB, Groq, React |
-| [**PropVoice**](https://github.com/sudharsan1094/propvoice-realestate-voice-agent) | Voice-based property discovery, lead qualification and CRM integration | Python, LiveKit, Next.js, Google Sheets |
+---
+
+## Featured projects
+
+### Java & backend systems
+
+| Project | Engineering focus |
+| :--- | :--- |
+| **[URL Shortener](https://github.com/sudharsan1094/url-shortener-backend-v1-)** | REST service using Java, Spring Boot, Redis, MySQL and JWT authentication. |
+| **[Real-time Collaborative Editor](https://github.com/sudharsan1094/realtime-editor)** | WebSocket-based document collaboration with Redis publish/subscribe, persistence and a React client. |
+
+### Applied AI & software infrastructure
+
+| Project | Engineering focus |
+| :--- | :--- |
+| **[PathGuard](https://github.com/sudharsan1094/PathGuard)** | Verifies candidate source patches with reproduction tests, isolated execution and regression checks. Python, Docker, pytest and MCP. |
+| **[MemoryOS](https://github.com/sudharsan1094/MemoryOS)** | Conversational AI memory extraction, storage and retrieval with ChromaDB, Groq and a React client. |
+| **[PropVoice](https://github.com/sudharsan1094/propvoice-realestate-voice-agent)** | AI voice agent prototype for property discovery, lead qualification and CRM integration using Python and LiveKit. |
+
+## Engineering spotlight — PathGuard
+
+```mermaid
+flowchart LR
+    A["Candidate patch"] --> B["Disposable copy"]
+    B --> C["Reproduction test"]
+    C --> D["Regression suite"]
+    D --> E["Verification result"]
+```
+
+[Review the implementation and setup instructions](https://github.com/sudharsan1094/PathGuard)
 
 ## Technical toolkit
 
-| Area | Tools and concepts |
+| Area | Technologies |
 | :--- | :--- |
 | Languages | Java, Python, SQL, JavaScript |
-| Backend | Spring Boot, Spring Security, REST APIs, JPA |
-| Data & messaging | MySQL, MongoDB, Redis, WebSockets, vector search |
-| AI engineering | LLM integration, memory retrieval, MCP, AI voice agents |
-| Development | Git, GitHub, Maven, Docker, pytest |
+| Backend | Spring Boot, Spring Security, REST APIs, JPA, Maven |
+| Databases & messaging | MySQL, MongoDB, Redis, WebSockets, ChromaDB |
+| AI engineering | LLM integration, memory retrieval, MCP, voice agents |
+| Engineering tools | Git, GitHub, Docker, pytest |
 
-## Current learning and research
+## Current focus
 
-- Developing deeper expertise in Java, Spring Boot and backend system design.
-- Practicing data structures, algorithms and database fundamentals.
-- Exploring AI infrastructure, retrieval-augmented generation (RAG) and vector databases.
-- Improving project reproducibility through architecture documentation, testing and measurable evaluation.
+- Java backend engineering, data structures and database fundamentals
+- System design, service reliability and reproducible testing
+- AI infrastructure, retrieval-augmented generation (RAG) and vector databases
 
-## Collaboration
+---
 
-I'm interested in software engineering and backend development opportunities, as well as projects at the intersection of software systems and applied AI.
+I'm interested in software engineering and backend development opportunities, including work that connects reliable software systems with applied AI.
 
-[Explore my public repositories](https://github.com/sudharsan1094?tab=repositories)
+[GitHub profile](https://github.com/sudharsan1094)
